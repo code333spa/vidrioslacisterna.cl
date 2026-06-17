@@ -1,0 +1,8 @@
+# robots.txt — Vidrios La Cisterna
+# https://vidrioslacisterna.cl/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://vidrioslacisterna.cl/sitemap.xml

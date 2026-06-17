@@ -1,0 +1,24 @@
+{
+  "name": "Vidrios La Cisterna",
+  "short_name": "Vidrios La Cisterna",
+  "description": "Vidriería de urgencia 24/7. Cambio y reparación de vidrios a domicilio en la Región Metropolitana.",
+  "lang": "es-CL",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B5FC2",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
